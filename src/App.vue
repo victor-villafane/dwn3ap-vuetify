@@ -3,8 +3,10 @@ import { RouterView } from 'vue-router'
 </script>
 
 <template>
-  <RouterView name="navbar" />
-  <RouterView />
+  <v-app>
+    <RouterView name="navbar" />
+    <RouterView />
+  </v-app>
 </template>
 
 <style scoped></style>
